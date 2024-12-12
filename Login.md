@@ -46,8 +46,8 @@
       - **Response body**:
         ```json
         {
+          "data": null,
           "message": "Internal Server error",
-          "code": 5500,
-          "data": null
+          "status_code": 500
         }
         ```
