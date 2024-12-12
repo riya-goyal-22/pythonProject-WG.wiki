@@ -1,5 +1,5 @@
 ### User Signup
-- **POST** `/signup`
+- **POST** `/user/signup`
   - **Description**: Create a new user account.
 
   - **Request cURL**:
