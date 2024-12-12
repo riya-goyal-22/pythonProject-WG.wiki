@@ -1,0 +1,53 @@
+### User Login
+- **POST** `/user/login`
+  - **Description**: Login user.
+
+  - **Request cURL**:
+    ```bash
+    curl --location 'http://127.0.0.1:5000/user/login' \
+    --header 'Content-Type: application/json' \
+    --data-raw '{
+      "email": "riyagoyal938@gmail.com",
+      "password": "Pass@1234"
+    }'
+    ```
+
+  - **Responses**:
+    - **200**: User login successfully.
+      - **Response body**:
+        ```json
+        {
+          "data": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyX2lkIjoiYWY4NDFkZGQtN2Q2My00Zjc0LTkyMTAtZDY0ZmMxM2RiMzZhIiwiZW1haWwiOiJyaXlhZ295YWw5MzhAZ21haWwuY29tIiwicm9sZSI6ImRvbm9yIiwiZXhwIjoxNzMzOTkwOTQ0fQ.VKYxG-dRHk-apqPWPigw3fTdiAnauwLAKs7bdqOAfb8",
+          "message": "Success",
+          "status_code": 200
+        }
+        ```
+
+    - **400**: Bad Request.
+      - Bad Request occurs in case of validation failure or invalid request body.
+      - **Response bodies**:
+        ```json
+        {
+          "data": null,
+          "message": "Missing required fields",
+          "status_code": 400
+        }
+        ```
+
+        ```json
+        {
+          "data": null,
+          "message": "Invalid Email Id",
+          "status_code": 401
+        }
+        ```
+
+    - **500**: Internal Server Error.
+      - **Response body**:
+        ```json
+        {
+          "message": "Internal Server error",
+          "code": 5500,
+          "data": null
+        }
+        ```
