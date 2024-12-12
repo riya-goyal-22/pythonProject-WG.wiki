@@ -1,5 +1,5 @@
 ### User Profile
-- **POST** `/user/profile`
+- **GET** `/user/profile`
   - **Description**: User profile.
 
   - **Request cURL**:
