@@ -33,7 +33,7 @@
         {
           "data": null,
           "message": "Token expired - Please renew your token.",
-          "status_code": 401
+          "status_code": 4102
         }
         ```
 
@@ -43,6 +43,6 @@
         {
           "data": null,
           "message": "Internal server error",
-          "status_code": 500
+          "status_code": 5000
         }
         ```
