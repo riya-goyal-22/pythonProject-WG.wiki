@@ -30,7 +30,7 @@
         {
           "data": null,
           "message": "Missing required fields",
-          "status_code": 400
+          "status_code": 4001
         }
         ```
 
@@ -38,7 +38,7 @@
         {
           "data": null,
           "message": "Invalid Email Id",
-          "status_code": 401
+          "status_code": 4003
         }
         ```
 
@@ -48,6 +48,6 @@
         {
           "data": null,
           "message": "Internal Server error",
-          "status_code": 500
+          "status_code": 5000
         }
         ```
