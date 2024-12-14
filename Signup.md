@@ -26,14 +26,14 @@
         }
         ```
 
-    - **400**: Bad Request.
+    - **422**: Unprocessable entity.
       - Bad Request occurs in case of validation failure or invalid request body.
       - **Response bodies**:
         ```json
         {
           "data": null,
           "message": "User with email riyagoyal938@gmail.com already exists",
-          "status_code": 400
+          "status_code": 4003
         }
         ```
 
@@ -41,7 +41,7 @@
         {
           "data": null,
           "message": "Password not strong",
-          "status_code": 400
+          "status_code": 4003
         }
         ```
 
@@ -51,6 +51,6 @@
         {
           "data": null,
           "message": "Internal Server error",
-          "status_code": 5500,
+          "status_code": 5000,
         }
         ```
