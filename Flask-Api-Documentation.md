@@ -39,3 +39,22 @@ A restful API that allows users to interact with NGO Management system
 
  - [Delete NGOs](https://github.com/riya-goyal-22/pythonProject-WG/wiki/Delete-NGO-by-ID)
    - **DELETE** `/admin/ngo/<ngo_id>`
+
+## Custom Error codes
+
+
+ - **4000**: MISSING_REQUEST_BODY
+ - **4001**: MISSING_REQUIRED_FIELDS
+ - **4002**: INVALID_REQUEST_BODY_FORMAT
+ - **4003**: VALIDATION_FAILURE
+ - **4004**: ID_NOT_EXIST
+
+ - **4100**: INVALID_CREDENTIALS
+ - **4101**: INVALID_ACCESS
+ - **4102**: TOKEN_EXPIRED
+ - **4103**: TOKEN_INVALID
+ - **4104**: TOKEN_MISSING
+
+ - **5000**: DB_ERROR
+ - **5001**: UNEXPECTED_ERROR
+
