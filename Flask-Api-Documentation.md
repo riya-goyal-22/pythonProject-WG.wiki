@@ -26,16 +26,16 @@ A restful API that allows users to interact with NGO Management system
  - [View all NGOs](https://github.com/riya-goyal-22/pythonProject-WG/wiki/Get-all-NGOs)
    - **GET** `/user/ngo/all`
 
- - [View NGO by id]
+ - [View NGO by id](https://github.com/riya-goyal-22/pythonProject-WG/wiki/Get-NGO-by-ID)
    - **GET** `/user/ngo/<ngo_id>`
 
 ## Admin
 
- - [Add NGO]
+ - [Add NGO](https://github.com/riya-goyal-22/pythonProject-WG/wiki/Create-NGO)
    - **POST** `/admin/ngo`
 
- - [Update NGO]
+ - [Update NGO](https://github.com/riya-goyal-22/pythonProject-WG/wiki/Update-NGO)
    - **PUT** `/admin/ngo/<ngo_id>`
 
- - [View all NGOs]
+ - [Delete NGOs](https://github.com/riya-goyal-22/pythonProject-WG/wiki/Delete-NGO-by-ID)
    - **DELETE** `/admin/ngo/<ngo_id>`
