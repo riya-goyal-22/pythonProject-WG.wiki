@@ -1,5 +1,5 @@
 ### Update NGO
-- **POST** `/admin/ngo/<ngo_id>`
+- **PUT** `/admin/ngo/<ngo_id>`
   - **Description**: Update NGO by ID.
 
   - **Request cURL**:
