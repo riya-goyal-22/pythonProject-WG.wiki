@@ -23,7 +23,7 @@
         }
         ```
 
-    - **400**: Bad Request.
+    - **422**: Unprocessable entity.
       - Bad Request occurs in case of validation failure or invalid request body.
       - **Response bodies**:
         ```json
